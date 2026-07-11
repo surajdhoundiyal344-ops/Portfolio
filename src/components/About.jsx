@@ -1,3 +1,4 @@
+import { motion } from "framer-motion";
 import { FaUserGraduate, FaCode, FaLaptopCode } from "react-icons/fa";
 
 function About() {
@@ -14,7 +15,13 @@ function About() {
 
         <div className="grid md:grid-cols-3 gap-8">
 
-          <div className="bg-slate-800 p-8 rounded-2xl text-center hover:scale-105 transition">
+          <motion.div
+            className="bg-slate-800 p-8 rounded-2xl text-center hover:scale-105 transition"
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.5 }}
+          >
             <FaUserGraduate className="text-5xl text-blue-400 mx-auto mb-5" />
 
             <h3 className="text-xl font-semibold mb-3">
@@ -24,9 +31,15 @@ function About() {
             <p className="text-gray-400">
               Final Year B.Tech CSE (Cyber Security) student at DIT University.
             </p>
-          </div>
+          </motion.div>
 
-          <div className="bg-slate-800 p-8 rounded-2xl text-center hover:scale-105 transition">
+          <motion.div
+            className="bg-slate-800 p-8 rounded-2xl text-center hover:scale-105 transition"
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.7 }}
+          >
             <FaCode className="text-5xl text-blue-400 mx-auto mb-5" />
 
             <h3 className="text-xl font-semibold mb-3">
@@ -36,9 +49,15 @@ function About() {
             <p className="text-gray-400">
               Passionate about Java, Web Development, AI, and building real-world projects.
             </p>
-          </div>
+          </motion.div>
 
-          <div className="bg-slate-800 p-8 rounded-2xl text-center hover:scale-105 transition">
+          <motion.div
+            className="bg-slate-800 p-8 rounded-2xl text-center hover:scale-105 transition"
+            initial={{ opacity: 0, y: 40 }}
+            whileInView={{ opacity: 1, y: 0 }}
+            viewport={{ once: true }}
+            transition={{ duration: 0.9 }}
+          >
             <FaLaptopCode className="text-5xl text-blue-400 mx-auto mb-5" />
 
             <h3 className="text-xl font-semibold mb-3">
@@ -48,7 +67,7 @@ function About() {
             <p className="text-gray-400">
               Looking for Software Development and AI opportunities to solve impactful problems.
             </p>
-          </div>
+          </motion.div>
 
         </div>
 
